@@ -1,0 +1,38 @@
+/* Midnight Coop — page chrome around the game canvas. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0d1226;
+  color: #f5eeda;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+}
+
+#game {
+  width: min(1280px, 96vw);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 3px solid #6b4a2f;
+  border-radius: 10px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+  background: #141b31;
+  cursor: crosshair;
+}
+
+.hint {
+  margin: 0;
+  font-size: 14px;
+  color: #c9d4ef;
+  text-align: center;
+}
